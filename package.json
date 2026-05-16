@@ -1,0 +1,29 @@
+{
+  "name": "ward-sight",
+  "version": "1.0.0",
+  "description": "WardSight 是一个面向夜班值班医护人员的病区态势 ASCII 终端工具。它从 HIS/护理系统中采集患者床位、生命体征、告警信息，在终端中以高密度 ASCII / Low-pixel 布局一屏展示全病区关键指标，帮助值班人员在不切换多个系统的前提下快速掌握病区状态。特别适合于值班室老旧终端、低带宽环境或 SSH 远程值班场景。",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "jest",
+    "export": "ts-node src/index.ts --export"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.27",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^25.6.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
